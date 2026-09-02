@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NOUVEAUTES</title>
+    <style>
+        *{
+    margin: 0%;
+    padding: 0%;
+    font-family: 'Times New Roman', Times, serif;
+}
+body{
+    height: 100%;
+}
+.navbar{
+    display: flex;
+    background-color: black;
+    padding: 12px 3%;
+    position: sticky;
+    justify-content: space-between;
+    top: 0%;
+}
+.navbar .logo h1{
+    color: white;
+    cursor: pointer;
+    font-size: 22px;
+}
+.navbar .menu li{
+    display: inline-block;
+    list-style: none;
+}
+.navbar .menu li a{
+    text-decoration: none;
+    color: white;
+    display: block;
+    margin-left: 20px;
+    font-size: 20px;
+    font-weight: bold;
+}
+.navbar .menu li .active{
+    border-bottom: 2px solid red;
+}
+.navbar .menu li .active:hover{
+    border-bottom: 2px solid white;
+    color: red;
+}
+.navbar .menu li .lien2:hover{
+     border-bottom: 2px solid white;
+    color: red;
+}
+.navbar .menu li .lien3:hover{
+     border-bottom: 2px solid white;
+    color: red;
+}
+
+/* Partie le footer (pied de page) */
+footer{
+    padding: 10px;
+    background-color: #424144;
+    height: 50px;
+}
+footer p{
+    font-size: 20px;
+    color: white;
+    text-align: center;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-weight: bolder;
+    padding: 15px;
+}
+footer p a{
+    text-decoration: none;
+    color:  rgb(253, 9, 9);
+    font-size: 25px;
+}
+
+/* Ceci est le code du responsive design pour les écrans de moins de 768px (tablettes et téléphones portables) */ 
+@media screen and (max-width: 768px) {
+    .navbar .logo h1{
+        font-size: 18px;
+    }
+    .navbar .menu li a{
+        font-size: 20px;
+        margin-left: 10px; 
+        width: 90%;
+        height: auto;
+    }
+     .navbar .menu li a{
+            font-size: 18px;
+            margin-left: 5px;
+            width: 90%;
+            height: auto;
+        }
+        footer{
+            width: 90%;
+            height: auto;
+        }
+        footer p{
+            font-size: 18px;
+        }
+        footer p a{
+            font-size: 20px;
+        }
+    @media screen and (max-width: 480px) {
+        .navbar .logo h1{
+            font-size: 18px;
+        }
+       .navbar .menu li a{
+            font-size: 18px;
+            margin-left: 5px;
+            width: 90%;
+            height: auto;
+        }
+        
+    }
+
+    </style>
+</head>
+<body>
+        <!-- le menu de navigation -->
+    <nav class="navbar">
+        <div class="logo">
+            <h1>CM-Shop</h1>
+        </div>
+        <ul class="menu">
+            <li><a href="index.html" class="active">Accueil</a></li>
+            <li><a href="nouv.html" class="lien2">Nouveautés</a></li>
+            <li><a href="#" class="lien3">Solde</a></li>
+            <li><a href="#" class="fa-solid fa-user"></a></li>
+            <li><a href="#" class="fa-solid fa-cart-arrow-down"></a></li>
+        </ul>
+    </nav>
+
+     <footer>
+        <p>Copyright@2026 <a href="#">CodingMousto-Shop</a> formation en developpement web/codingmousto@gmail.com</p>
+     </footer>
+</body>
+</html>
